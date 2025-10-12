@@ -1,0 +1,13 @@
+# core
+pandas
+numpy
+pyarrow
+
+# notebooks & plotting
+jupyter
+matplotlib
+seaborn
+plotly
+
+# utils (optional but handy)
+tqdm
