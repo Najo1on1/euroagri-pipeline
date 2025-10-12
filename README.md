@@ -1,39 +1,44 @@
-# EuroAgri Pipeline
+# 🌾 EuroAgri Pipeline
 
-**Climate-aware adaptive crop planning for EU regions — data & notebooks (01–08).**
+**The open-source data backbone for EuroAgri-Advisor, powering climate-adaptive crop intelligence.**
 
-This repo contains the **data-processing pipeline** behind  
-[EuroAgri-Advisor Live](https://github.com/Najo1on1/euroagri-dashboard):
+This repository contains the **Python notebooks and sample data** used to build, test, and validate
+the EuroAgri-Advisor models for **soils, irrigation, variety selection, and disease risk**.
 
-- 01–08 Jupyter notebooks (ingest → harmonize → disease risk → graph export)  
-- `data/sample/` tiny Parquet snapshots so notebooks run out-of-the-box  
-- Lightweight `requirements.txt` for reproducibility  
+---
 
-## 🧭 Structure
+## 📂 Directory Layout
+```
 notebooks/
-01_ingest_soils_2.ipynb
-02_ingest_climate_2.ipynb
-...
-08_graph_export_2.ipynb
+├── 01_ingest_soils_2.ipynb
+├── 02_ingest_climate_2.ipynb
+├── ...
+└── 08_graph_export_2.ipynb
 data/
-sample/
-climate_windows.parquet
-disease_risk.parquet
-soils.parquet
-soils_v01_diagnostics.parquet
-recommendations.parquet
+└── sample/
+    ├── climate_windows.parquet
+    ├── disease_risk.parquet
+    ├── soils.parquet
+    ├── soils_v01_diagnostics.parquet
+    └── recommendations.parquet
 requirements.txt
+```
 
-bash
-Copy code
-
-## 🚀 Quickstart
+## ⚡ Quick Setup
 ```bash
-# create & activate any Python env
+git clone https://github.com/Najo1on1/euroagri-pipeline.git
+cd euroagri-pipeline
 pip install -r requirements.txt
-jupyter lab   # or: jupyter notebook
-Open notebooks/01_… and run in order using the sample data.
-For full datasets, keep them outside the repo and update paths in the notebooks.
+jupyter lab
+Run the notebooks in sequence (01 → 08) using the demo data in data/sample/.
+For production runs, swap in your full Parquet datasets.
+```
 
-📄 License
-MIT — © 2025 Muwanguzi Jonathan
+🤝 Contributing
+
+Pull requests are welcome fro the purposes of improvements to notebooks, documentation, or sample data.
+To maintain small diffs, please use nbstripout before committing.
+
+📜 License
+Released under the MIT License
+© 2025 Muwanguzi Jonathan
